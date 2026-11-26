@@ -1,0 +1,68 @@
+name: smart_fit_pro
+description: "Smart Fit Pro - Fitness App con sensores (huella, podómetro, acelerómetro, giroscopio) y GPS. Proyecto integrador Parcial 3 - UPFIM."
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Estado (patrón Provider / ChangeNotifier)
+  provider: ^6.1.5
+
+  # Sensor 1: Huella dactilar / biometría
+  local_auth: ^3.0.0
+
+  # Sensor 2: Podómetro (STEP_COUNTER)
+  pedometer: ^4.2.0
+
+  # Sensores 3 y 4: Acelerómetro y Giroscopio
+  sensors_plus: ^7.0.0
+
+  # GPS y mapa interactivo (OpenStreetMap, no requiere API key)
+  geolocator: ^14.0.0
+  flutter_map: ^8.2.0
+  latlong2: ^0.9.1
+
+  # Permisos en tiempo de ejecución
+  permission_handler: ^12.0.0
+
+  # Persistencia local
+  sqflite: ^2.4.2
+  path: ^1.9.0
+  shared_preferences: ^2.5.3
+
+  # Utilidades
+  crypto: ^3.0.6          # hash SHA-256 de contraseñas
+  intl: ^0.20.2           # formato de fechas
+  fl_chart: ^1.0.0        # gráficas en tiempo real
+  url_launcher: ^6.3.1    # correo de quejas y sugerencias
+
+  # v2: widget de pantalla de inicio y compartir logros
+  home_widget: ^0.10.0
+  share_plus: ^13.3.1
+  cross_file: ^0.3.4
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+# Ícono de la app en el celular:  dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#050707"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+  min_sdk_android: 24
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
